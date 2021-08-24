@@ -3,8 +3,7 @@
 To change that grey person 👤, create a new css box applicable only in "meetings" and add the following code, replacing URL by the location of the image you want to use as avatar: 
 
 ```
-/* change avatar in meetings list,
-   change avatar inside meeting items */
+/* change default avatar in official meetings */
 div#meetings div.author-data span.author__avatar img,
 div.view-header div.author-data span.author__avatar img {  
   display: none;  
