@@ -1,6 +1,6 @@
 ## Change default avatar in official meetings
 
-To change that grey person, create a new css box applicable only in "meetings" and add the following code, replacing URL by the location of the image you want to use as avatar: 
+To change that grey person 👤, create a new css box applicable only in "meetings" and add the following code, replacing URL by the location of the image you want to use as avatar: 
 
 ```
 /* change avatar in meetings list,
