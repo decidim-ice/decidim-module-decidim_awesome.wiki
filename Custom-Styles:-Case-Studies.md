@@ -1,17 +1,24 @@
-# Meetings component
+***
 
-Here are some customisations that can be made in any meetings component. To apply them, follow these steps:
+Here are some customisations that can be useful. To apply them, follow these steps:
 1. Enter to admin panel > Decidim awesome > Custom styles
-1. Add a new CSS box (link at the bottom)
-1. Copy & Paste the code of the case you want to apply, replacing UPPERCASE WORDS if needed, e.g. URL
+1. Add a new CSS box (link at the bottom of the page)
+1. Copy & Paste the code of the case you want to apply, replacing UPPERCASE WORDS with relevant information, if needed (e.g. URL)
 1. Select the component(s) to which you want to apply the customisation in "Applicable only in these cases".
 
-Customisations work in Firefox, Chrome and Safari. Not tested in other browsers yet.
+Customisations have been tested in Firefox, Chrome, and Safari browsers.
 
+***
+
+# Meetings component
 
 ## Change avatar in official meetings
 
-To change that grey person 👤, use the following code, replacing URL by the location of the image you want to use as avatar: 
+![Avatar changed for official meetings](http://demo.platoniq.net/uploads/decidim/attachment/file/108/big_official-meeting.png)
+
+To change the grey person 👤  to a custom avatar, use the following code, replacing URL by the location of the image you want to use as avatar.
+
+⚠️ Remember to select "meetings" in "Applicable only in these cases" to avoid undesirable behaviours in other components.
 
 ```
 /* change default avatar in official meetings */
@@ -32,11 +39,40 @@ div.view-header div.author-data span.author__avatar {
 }
 ```
 
-## Hide map
+## Hide meetings map
 
-To hide the map above the meetings list, use the following code in the CSS box and select "meetings" in "Applicable only in these cases":
+To hide the map above the meetings list, paste the following code in the CSS box. 
+
+⚠️ Remember to select "meetings" in "Applicable only in these cases" to avoid hiding maps in other components.
 
 ```
 /* hide map in meetings list */
 div#map { display: none; } 
+```
+
+***
+
+# Proposals component
+
+## Hide some filters in proposals list
+
+Select the code of the filter you want to hide and paste it to the CSS box. 
+
+⚠️ Remember to restrict the affected components in "Applicable only in these cases" to avoid hiding filters in other components.
+
+```
+/* hide status filter */
+div.filters__section.state_check_boxes_tree_filter { display: none; }
+
+/* hide category filter */
+div.filters__section.category_id_check_boxes_tree_filter { display: none; }
+
+/* hide origin filter */
+div.filters__section.origin_check_boxes_tree_filter { display: none; }
+
+/* hide my activity filter */
+div.filters__section.activity_collection_radio_buttons_filter { display: none; }
+
+/* hide related to filter */
+div.filters__section.related_to_collection_radio_buttons_filter { display: none; }
 ```
