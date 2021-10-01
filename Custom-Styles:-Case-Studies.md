@@ -29,7 +29,7 @@ div.view-header div.author-data span.author__avatar img {
 div#meetings div.author-data span.author__avatar,
 div.view-header div.author-data span.author__avatar { 
   background-image: url(URL);
-  background-size: cover;
+  background-size: contain;
   width: 25px;
   height: 25px;
   border-radius: 50%;
