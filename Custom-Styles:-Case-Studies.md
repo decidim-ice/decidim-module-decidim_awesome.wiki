@@ -50,6 +50,18 @@ To hide the map above the meetings list, paste the following code in the CSS box
 div#map { display: none; } 
 ```
 
+## Hide filter sidebar
+
+To hide the filter in the meetings list, paste the following code in the CSS box. 
+
+⚠️ Remember to restrict the affected components in "Applicable only in these cases" to avoid unexpected behaviour in other components.
+
+```
+/* hide filter sidebar */
+div.filters__section, div.filters, div.filters-controls.hide-for-mediumlarge, div.card.card--secondary.show-for-mediumlarge { display:none; }
+div#meetings { width: 100%; }
+```
+
 ***
 
 # Proposals component
