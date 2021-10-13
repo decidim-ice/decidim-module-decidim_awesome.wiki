@@ -58,7 +58,9 @@ To hide the filter in the meetings list, paste the following code in the CSS box
 
 ```
 /* hide filter sidebar */
-div.filters__section, div.filters, div.filters-controls.hide-for-mediumlarge, div.card.card--secondary.show-for-mediumlarge { display:none; }
+div.filters__section, div.filters, 
+div.filters-controls.hide-for-mediumlarge, div.card.card--secondary.show-for-mediumlarge 
+  { display:none; }
 div#meetings { width: 100%; }
 ```
 
