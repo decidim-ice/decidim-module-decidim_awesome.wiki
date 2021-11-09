@@ -18,6 +18,7 @@ To remove the creation date of a process card
 ```
 li.card-data__item.creation_date_status { display:none; }
 ```
+⚠️ Remember to select "Process" in "Applicable only in these cases".
 
 # Meetings component
 
