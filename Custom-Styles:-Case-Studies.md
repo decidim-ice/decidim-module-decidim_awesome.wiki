@@ -9,10 +9,19 @@ Here are some customisations that can be useful. To apply them, follow these ste
 Customisations have been tested in Firefox, Chrome, and Safari browsers.
 
 ***
+# Participatory process
+
+## Remove creation date of process 
+
+To remove the creation date of a process card 
+
+```
+li.card-data__item.creation_date_status { display:none; }
+```
 
 # Meetings component
 
-## Change avatar in official meetings
+## Change avatar in official mcalendar.google.com/eetings
 
 ![Avatar changed for official meetings](http://demo.platoniq.net/uploads/decidim/attachment/file/108/big_official-meeting.png)
 
