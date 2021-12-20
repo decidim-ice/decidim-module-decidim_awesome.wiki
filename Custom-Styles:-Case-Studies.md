@@ -22,7 +22,7 @@ li.card-data__item.creation_date_status { display:none; }
 
 # Meetings component
 
-## Change avatar in official mcalendar.google.com/eetings
+## Change avatar in official meetings
 
 ![Avatar changed for official meetings](http://demo.platoniq.net/uploads/decidim/attachment/file/108/big_official-meeting.png)
 
