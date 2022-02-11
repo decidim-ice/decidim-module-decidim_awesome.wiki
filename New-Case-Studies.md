@@ -2,7 +2,9 @@
 
 ## Hide "The process" tab
 
-Sometimes, there isn't much to say in "The Process" tab. 
+Sometimes, there isn't much to say in "The Process" tab.
+
+![An example image](https://user-images.githubusercontent.com/72607737/153584850-f14f58ac-9213-4a06-b73e-69d1e6bdd5b6.png)
 
 If this is your case, use the following css code to hide the first tab of the process menu:
 
