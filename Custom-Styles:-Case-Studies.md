@@ -11,6 +11,28 @@ Customisations have been tested in Firefox, Chrome, and Safari browsers.
 ***
 # Participatory process
 
+## Remove general header 
+
+To remove the header of the process
+
+```
+.process-header {
+  display: none;
+}
+```
+⚠️ Remember to select "Process" in "Applicable only in these cases".
+
+## Remove description
+
+To remove the description of the process
+
+```
+.columns.medium-7.mediumlarge-8 > div.section:first-child {
+   display: none
+}
+```
+⚠️ Remember to select "Process" in "Applicable only in these cases".
+
 ## Remove creation date of process 
 
 To remove the creation date of a process card 
