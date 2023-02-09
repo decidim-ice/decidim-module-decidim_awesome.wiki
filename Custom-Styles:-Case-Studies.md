@@ -9,6 +9,95 @@ Here are some customisations that can be useful. To apply them, follow these ste
 Customisations have been tested in Firefox, Chrome, and Safari browsers.
 
 ***
+# Look & Feel platform
+
+## Menu (Header) with gradient colors (+ Bonus animated line)
+
+```
+.title-bar {
+  background: #ed2c6c;
+  background: linear-gradient(90deg,#682890,#ed2c6c);
+  border-top-color: transparent;
+}
+.navbar {
+  --borderWidth: 3px;
+  background: #ed2c6c;
+  background: linear-gradient(90deg,#682890,#ed2c6c);
+  position:relative;
+}
+.navbar>.row.column {
+  margin-bottom: var(--borderWidth);
+}
+.navbar:after {
+  content:'';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  height: var(--borderWidth);
+  width: 100%;
+  background: linear-gradient(90deg,#ed2c6c,#682890);
+  animation: animatedgradient 3s ease alternate infinite;
+  background-size: 300% 300%;
+}
+@keyframes animatedgradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+```
+## Footer (Header) with gradient colors 
+
+```
+.main-footer {
+  background: #ed2c6c;
+  background: linear-gradient(90deg,#682890,#ed2c6c);
+  position: relative;
+  padding-top: 20px;
+  margin-left: -20px;
+  padding-left: 20px;
+  color: #fff;
+}
+.main-footer a {
+  color: #fff;
+}
+```
+
+## Search engine with colors 
+
+```
+.topbar__search input {
+  background: #fff;
+}
+.topbar__search:not(:focus-within) button {
+  background: #fff;
+}
+.topbar__search:not(:focus-within) button {
+  color: hsla(0, 0%, 0%, 0.5);
+}
+.topbar__search input::placeholder {
+  color: #333;
+}
+/* Estil del menu */
+.main-nav__link a {
+  font-family: sans-serif;
+  color: #ffffff;
+  border-radius: 5px;
+}
+.main-nav__link--active a {
+  box-shadow: none;
+  background-color: rgba(0, 185, 242,.6);
+}
+.main-nav__link {
+  margin: 10px;
+}
+```
+
 # Participatory process
 
 ## Remove general header 
